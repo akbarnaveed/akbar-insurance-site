@@ -1,0 +1,74 @@
+{
+  "hero": {
+    "headline": "About Akbar Insurance Broker",
+    "subheadline": "A trusted independent broker dedicated to finding the right coverage for every client — with honesty, care, and expertise."
+  },
+  "story": {
+    "heading": "Our Story",
+    "paragraphs": [
+      {
+        "id": "p1",
+        "text": "Akbar Insurance Broker was founded on a simple belief: every person deserves insurance advice they can trust. Too many people end up with the wrong coverage — either overpaying for what they don't need, or underinsured when it matters most."
+      },
+      {
+        "id": "p2",
+        "text": "As an independent broker, we work for you — not the insurance companies. That means we shop the market, compare policies from multiple providers, and recommend only what genuinely fits your situation."
+      },
+      {
+        "id": "p3",
+        "text": "Whether you're a first-time homeowner, a new driver, a growing family, or a small business owner, we take the time to understand your life and find coverage that protects it."
+      }
+    ]
+  },
+  "values": {
+    "heading": "What We Stand For",
+    "items": [
+      {
+        "id": "v1",
+        "title": "Honesty First",
+        "description": "We give you straight answers. No jargon, no upselling — just clear, honest advice about what you need and why."
+      },
+      {
+        "id": "v2",
+        "title": "Your Interests, Always",
+        "description": "As an independent broker, our loyalty is to you. We compare the market to find the best fit, not the best commission."
+      },
+      {
+        "id": "v3",
+        "title": "Accessible & Responsive",
+        "description": "We're reachable by phone or WhatsApp. When you have a question or need to make a claim, we're here — not just during business hours."
+      },
+      {
+        "id": "v4",
+        "title": "Long-Term Relationships",
+        "description": "We're not a one-time transaction. We review your coverage as your life changes and make sure you're always properly protected."
+      }
+    ]
+  },
+  "credentials": {
+    "heading": "Broker Credentials",
+    "items": [
+      {
+        "id": "c1",
+        "label": "Licensed Insurance Broker",
+        "detail": "Fully licensed and regulated to provide insurance brokerage services in Ontario."
+      },
+      {
+        "id": "c2",
+        "label": "Independent Broker",
+        "detail": "Not tied to any single insurer — we compare across multiple providers to find your best option."
+      },
+      {
+        "id": "c3",
+        "label": "Multiple Lines of Coverage",
+        "detail": "Authorised to broker auto, home, life, and commercial insurance products."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Ready to Get the Right Coverage?",
+    "subheading": "Reach out today for a no-obligation conversation about your insurance needs.",
+    "buttonLabel": "Get in Touch",
+    "phone": "437-771-6815"
+  }
+}

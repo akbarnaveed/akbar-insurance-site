@@ -1,0 +1,69 @@
+{
+  "hero": {
+    "headline": "Protecting What Matters Most",
+    "subheadline": "At Akbar Insurance Broker, we shop many insurers to find auto, home, tenant and business coverage that fits you. Free, no-obligation quotes with fast replies.",
+    "ctaPrimary": "Get a Free Quote on WhatsApp",
+    "ctaSecondary": "Call Us Now: 437-771-6815"
+  },
+  "contactBar": {
+    "text": "Call, text or WhatsApp for a free, no-obligation quote",
+    "phone": "437-771-6815"
+  },
+  "services": {
+    "heading": "What We Cover",
+    "subheading": "Clear, honest coverage for you, your home, your business and your professional work.",
+    "items": [
+      {
+        "id": "svc-1",
+        "title": "Auto Insurance",
+        "description": "Cover for you, your car and other drivers. We compare insurers and explain your options, including liability, collision and optional add-ons."
+      },
+      {
+        "id": "svc-2",
+        "title": "Home Insurance",
+        "description": "Protect your home, belongings and liability. We explain what's covered, including water damage options, so there are no surprises."
+      },
+      {
+        "id": "svc-3",
+        "title": "Tenant Insurance",
+        "description": "Renting? Protect your belongings, your personal liability and extra living costs after a covered loss, and give your landlord proof of coverage."
+      },
+      {
+        "id": "svc-4",
+        "title": "Commercial General Liability",
+        "description": "Protection if your business causes injury or property damage to others, including legal defence costs. Landlords and clients often require it."
+      },
+      {
+        "id": "svc-5",
+        "title": "Professional Liability",
+        "description": "Protection if a client says your advice or work caused them a financial loss, including legal defence costs, even when the claim has no merit. Often called errors and omissions (E&O) insurance."
+      }
+    ]
+  },
+  "whyUs": {
+    "heading": "Why Choose Akbar?",
+    "items": [
+      {
+        "id": "why-1",
+        "title": "Personal Service",
+        "description": "We take the time to understand your needs and find coverage that truly fits — not just the cheapest option."
+      },
+      {
+        "id": "why-2",
+        "title": "Multiple Providers",
+        "description": "As an independent broker, we compare policies from multiple insurers to find the right fit for you."
+      },
+      {
+        "id": "why-3",
+        "title": "Always Accessible",
+        "description": "Call or WhatsApp us, even after hours and on holidays for urgent quotes. We're here when you need us most."
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Get in Touch",
+    "subheading": "We're here to help. Leave your details and we'll get back to you shortly.",
+    "phone": "437-771-6815",
+    "submitLabel": "Send Message"
+  }
+}

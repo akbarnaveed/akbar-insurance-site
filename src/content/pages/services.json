@@ -1,0 +1,103 @@
+{
+  "hero": {
+    "headline": "Insurance Services",
+    "subheadline": "Comprehensive coverage for every stage of life and business. As your independent broker, we shop the market so you get the right protection at the right price."
+  },
+  "intro": {
+    "heading": "Why Work With an Independent Broker?",
+    "body": [
+      {
+        "id": "p1",
+        "text": "Unlike agents who represent a single insurer, an independent broker works for you. We have access to dozens of insurance companies and can compare policies, coverage, and pricing on your behalf."
+      },
+      {
+        "id": "p2",
+        "text": "That means unbiased advice, more choice, and a dedicated advocate in your corner — whether you're getting a new policy, renewing, or making a claim."
+      }
+    ],
+    "points": [
+      {
+        "id": "pt1",
+        "label": "Access to dozens of insurers",
+        "description": "We compare the market so you don't have to."
+      },
+      {
+        "id": "pt2",
+        "label": "Unbiased recommendations",
+        "description": "Our loyalty is to you, not to any one company."
+      },
+      {
+        "id": "pt3",
+        "label": "Claims support",
+        "description": "We advocate for you when it matters most."
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "s1",
+      "title": "Auto Insurance",
+      "slug": "auto",
+      "description": "Whether you drive a car, truck, or motorcycle, we'll find you the right auto coverage at a competitive rate. We compare top insurers to match your driving profile and budget.",
+      "bullets": [
+        "Liability and accident benefits",
+        "Collision and comprehensive coverage",
+        "Uninsured motorist protection",
+        "Discounts for bundling and safe driving"
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Home Insurance",
+      "slug": "home",
+      "description": "Your home is your most valuable asset. We help homeowners find comprehensive coverage that protects the structure, contents, and your personal liability.",
+      "bullets": [
+        "Dwelling and detached structures",
+        "Personal property and contents",
+        "Personal liability coverage",
+        "Additional living expenses if displaced"
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Tenant Insurance",
+      "slug": "tenant",
+      "description": "Renting doesn't mean going without protection. Tenant insurance covers your belongings and personal liability at an affordable monthly cost.",
+      "bullets": [
+        "Personal contents and valuables",
+        "Personal liability protection",
+        "Additional living expenses",
+        "Coverage for theft, fire, and water damage"
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Commercial General Liability",
+      "slug": "cgl",
+      "description": "CGL insurance is the foundation of any business protection plan. It covers third-party bodily injury, property damage, and advertising liability claims against your business.",
+      "bullets": [
+        "Third-party bodily injury claims",
+        "Property damage caused by your business",
+        "Products and completed operations liability",
+        "Advertising and personal injury liability"
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Professional Liability",
+      "slug": "professional",
+      "description": "If a client says your advice or work caused them a financial loss, professional liability (also called errors and omissions) can help with the cost of defending and resolving the claim.",
+      "bullets": [
+        "Claims of errors, omissions or negligent advice",
+        "Legal defence costs, even for claims without merit",
+        "Suited to consultants, advisors and other professionals",
+        "Proof of coverage for clients and contracts"
+      ]
+    }
+  ],
+  "cta": {
+    "heading": "Not Sure Which Coverage You Need?",
+    "body": "We'll walk you through your options and find the right fit. No pressure — just honest advice.",
+    "buttonLabel": "Get a Free Quote"
+  }
+}

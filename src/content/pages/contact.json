@@ -1,0 +1,20 @@
+{
+  "hero": {
+    "headline": "Get in Touch",
+    "subheadline": "We're here to help you find the right coverage. Reach out by phone, WhatsApp, or fill in the form below — we'll get back to you promptly."
+  },
+  "details": {
+    "heading": "Contact Details",
+    "phone": "437-771-6815",
+    "address": "100 Drumline Circle, Concord, ON",
+    "hours": "Mon – Fri: 9 AM – 6 PM. Urgent quotes after hours and on holidays by message.",
+    "responsePromise": "We typically respond within a few hours during business hours."
+  },
+  "form": {
+    "heading": "Send Us a Message",
+    "subheading": "Tell us what you need and we'll be in touch shortly.",
+    "submitLabel": "Send Message",
+    "successMessage": "Thank you! We've received your message and will be in touch shortly.",
+    "messagePlaceholder": "Tell us what you need — which type of insurance you're looking for, any questions you have, or simply say hello. We'll get back to you promptly."
+  }
+}

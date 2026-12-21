@@ -1,28 +1,171 @@
 {
   "pages/home/hero": {
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
     "mediaType": "image",
-    "currentUrl": "https://img1.wsimg.com/isteam/getty/1661171989"
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1661171989",
+    "searchQuery": "happy family home protection insurance trust",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2247546180",
+      "https://img1.wsimg.com/isteam/getty/2211859214",
+      "https://img1.wsimg.com/isteam/getty/2157021639",
+      "https://img1.wsimg.com/isteam/getty/1862038619"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-28T06:46:20.971Z",
+    "lastUpdated": "2026-10-28T06:46:20.971Z",
+    "gettyId": "1661171989",
+    "alternativeGettyIds": [
+      "2247546180",
+      "2211859214",
+      "2157021639",
+      "1862038619"
+    ]
   },
   "logo/horizontal": {
     "mediaType": "logo",
     "currentUrl": "/airo-assets/uploads/logo-horizontal-a5c479e7.png",
-    "naturalOrientation": "horizontal"
+    "searchQuery": "A clean, professional wordmark logo for \"Akbar Insurance Broker\". The word \"Akba",
+    "alternatives": [
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a4d22cfc-43e5-445b-95ea-1aefb553b3ac/session/c43b48a9-05b7-4f5a-ac39-5fca9bf7618d/horizontal-transparent-fd2ab05b-9d03-467f-95a0-7cf0826672dd/logo-logo.png"
+    ],
+    "productMockupsMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a4d22cfc-43e5-445b-95ea-1aefb553b3ac/session/c43b48a9-05b7-4f5a-ac39-5fca9bf7618d/horizontal-transparent-fd2ab05b-9d03-467f-95a0-7cf0826672dd/logo-logo.png": [
+        {
+          "type": "mug",
+          "label": "Mug",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a4d22cfc-43e5-445b-95ea-1aefb553b3ac/session/c43b48a9-05b7-4f5a-ac39-5fca9bf7618d/horizontal-mockup-mug-fd2ab05b-9d03-467f-95a0-7cf0826672dd/logo-logo.png"
+        },
+        {
+          "type": "card",
+          "label": "Business Card",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a4d22cfc-43e5-445b-95ea-1aefb553b3ac/session/c43b48a9-05b7-4f5a-ac39-5fca9bf7618d/horizontal-mockup-card-fd2ab05b-9d03-467f-95a0-7cf0826672dd/logo-logo.png"
+        },
+        {
+          "type": "tshirt",
+          "label": "T-Shirt",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a4d22cfc-43e5-445b-95ea-1aefb553b3ac/session/c43b48a9-05b7-4f5a-ac39-5fca9bf7618d/horizontal-mockup-tshirt-fd2ab05b-9d03-467f-95a0-7cf0826672dd/logo-logo.png"
+        },
+        {
+          "type": "box",
+          "label": "Packaging",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a4d22cfc-43e5-445b-95ea-1aefb553b3ac/session/c43b48a9-05b7-4f5a-ac39-5fca9bf7618d/horizontal-mockup-box-fd2ab05b-9d03-467f-95a0-7cf0826672dd/logo-logo.png"
+        }
+      ]
+    },
+    "productMockups": [
+      {
+        "type": "mug",
+        "label": "Mug",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a4d22cfc-43e5-445b-95ea-1aefb553b3ac/session/c43b48a9-05b7-4f5a-ac39-5fca9bf7618d/horizontal-mockup-mug-fd2ab05b-9d03-467f-95a0-7cf0826672dd/logo-logo.png"
+      },
+      {
+        "type": "card",
+        "label": "Business Card",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a4d22cfc-43e5-445b-95ea-1aefb553b3ac/session/c43b48a9-05b7-4f5a-ac39-5fca9bf7618d/horizontal-mockup-card-fd2ab05b-9d03-467f-95a0-7cf0826672dd/logo-logo.png"
+      },
+      {
+        "type": "tshirt",
+        "label": "T-Shirt",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a4d22cfc-43e5-445b-95ea-1aefb553b3ac/session/c43b48a9-05b7-4f5a-ac39-5fca9bf7618d/horizontal-mockup-tshirt-fd2ab05b-9d03-467f-95a0-7cf0826672dd/logo-logo.png"
+      },
+      {
+        "type": "box",
+        "label": "Packaging",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a4d22cfc-43e5-445b-95ea-1aefb553b3ac/session/c43b48a9-05b7-4f5a-ac39-5fca9bf7618d/horizontal-mockup-box-fd2ab05b-9d03-467f-95a0-7cf0826672dd/logo-logo.png"
+      }
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-28T06:46:33.685Z",
+    "lastUpdated": "2026-10-28T07:02:41.638Z",
+    "uploadSources": {
+      "/airo-assets/uploads/logo-horizontal-a5c479e7.png": "zo4b3euhm7_1793170939749_file_4mr01ccnbY.png"
+    },
+    "naturalOrientation": "horizontal",
+    "caption": "A clean, professional wordmark logo for \"Akbar Insurance Broker\". The word \"Akba"
   },
   "pages/home/services-home": {
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
     "mediaType": "image",
-    "currentUrl": "https://img1.wsimg.com/isteam/getty/2260313360"
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2260313360",
+    "searchQuery": "home house insurance protection family",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2292786485",
+      "https://img1.wsimg.com/isteam/getty/2236834239"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-28T06:46:35.860Z",
+    "lastUpdated": "2026-10-28T06:46:35.860Z",
+    "gettyId": "2260313360",
+    "alternativeGettyIds": [
+      "2292786485",
+      "2236834239"
+    ]
   },
   "pages/home/services-auto": {
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
     "mediaType": "image",
-    "currentUrl": "https://img1.wsimg.com/isteam/getty/2237968638"
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2237968638",
+    "searchQuery": "car insurance auto protection vehicle",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1364970883",
+      "https://img1.wsimg.com/isteam/getty/2223914843"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-28T06:46:37.339Z",
+    "lastUpdated": "2026-10-28T06:46:37.339Z",
+    "gettyId": "2237968638",
+    "alternativeGettyIds": [
+      "1364970883",
+      "2223914843"
+    ]
   },
   "logo/favicon": {
     "mediaType": "logo",
     "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a4d22cfc-43e5-445b-95ea-1aefb553b3ac/session/6335838b-fef9-4449-b3a1-1dbb00eda390/favicon-transparent-9a711bb7-621b-4b6e-8536-7c39d284f02a/logo-logo.png",
+    "searchQuery": "favicon",
+    "alternatives": [],
+    "logoSourceMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a4d22cfc-43e5-445b-95ea-1aefb553b3ac/session/6335838b-fef9-4449-b3a1-1dbb00eda390/favicon-transparent-9a711bb7-621b-4b6e-8536-7c39d284f02a/logo-logo.png": {
+        "sessionId": "6335838b-fef9-4449-b3a1-1dbb00eda390",
+        "logoId": "9a711bb7-621b-4b6e-8536-7c39d284f02a",
+        "groupId": "0796b0c4-d950-4b24-b9fc-37f9c2b9c9b1"
+      }
+    },
+    "logoGroupId": "0796b0c4-d950-4b24-b9fc-37f9c2b9c9b1",
+    "solidUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a4d22cfc-43e5-445b-95ea-1aefb553b3ac/session/6335838b-fef9-4449-b3a1-1dbb00eda390/favicon-transparent-9a711bb7-621b-4b6e-8536-7c39d284f02a/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a4d22cfc-43e5-445b-95ea-1aefb553b3ac/session/6335838b-fef9-4449-b3a1-1dbb00eda390/favicon-original-9a711bb7-621b-4b6e-8536-7c39d284f02a/logo-logo.png"
+    },
+    "userModified": false,
+    "createdAt": "2026-10-28T06:46:46.225Z",
+    "lastUpdated": "2026-10-28T06:46:59.176Z",
+    "surfaceMode": "light",
+    "generatedForSurfaceColor": "#ffffff",
     "lightSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a4d22cfc-43e5-445b-95ea-1aefb553b3ac/session/6335838b-fef9-4449-b3a1-1dbb00eda390/favicon-transparent-9a711bb7-621b-4b6e-8536-7c39d284f02a/logo-logo.png"
   },
   "pages/about/hero": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
     "mediaType": "image",
-    "currentUrl": "https://img1.wsimg.com/isteam/getty/2280635653"
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2280635653",
+    "searchQuery": "professional insurance broker advisor meeting client office",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2169215456",
+      "https://img1.wsimg.com/isteam/getty/1474092581",
+      "https://img1.wsimg.com/isteam/getty/2268637031"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-28T06:49:49.340Z",
+    "lastUpdated": "2026-10-28T06:49:49.340Z",
+    "gettyId": "2280635653",
+    "alternativeGettyIds": [
+      "2169215456",
+      "1474092581",
+      "2268637031"
+    ]
   }
 }

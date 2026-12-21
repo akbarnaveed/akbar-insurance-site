@@ -1,0 +1,20 @@
+/**
+ * Google Maps API Configuration Endpoint
+ *
+ * Returns the Google Maps API key for client-side map rendering.
+ * The API key is stored securely in the secrets manager.
+ */
+
+import type { Request, Response } from 'express';
+import { getSecret } from '#airo/secrets';
+
+export default function GET(_req: Request, res: Response): void {
+  const apiKey = getSecret('GOOGLE_MAPS_API_KEY');
+
+  if (!apiKey) {
+    res.status(500).json({ error: 'Google Maps API key not configured' });
+    return;
+  }
+
+  res.json({ apiKey });
+}
